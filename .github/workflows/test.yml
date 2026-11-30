@@ -1,0 +1,30 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  odoo19:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16
+        env: {POSTGRES_USER: odoo, POSTGRES_PASSWORD: odoo, POSTGRES_DB: postgres}
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: fabricq-utilities}
+      - uses: actions/checkout@v4
+        with: {repository: odoo/odoo, ref: "19.0", path: odoo, fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install Odoo requirements
+        run: |
+          sudo apt-get update && sudo apt-get install -y libldap2-dev libsasl2-dev
+          pip install -r odoo/requirements.txt
+      - name: Run tests
+        run: |
+          MODULES=$(grep -l '"installable": True' fabricq-utilities/*/__manifest__.py | xargs -n1 dirname | xargs -n1 basename | paste -sd,)
+          TAGS=$(echo "$MODULES" | sed 's/[^,]*/\/&/g')
+          python odoo/odoo-bin -d test --db_host localhost --db_user odoo --db_password odoo \
+            --addons-path=odoo/addons,fabricq-utilities -i "$MODULES" \
+            --test-enable --test-tags="$TAGS" --stop-after-init --log-level=test 2>&1 | tee test.log
+          grep -q "0 failed, 0 error(s)" test.log

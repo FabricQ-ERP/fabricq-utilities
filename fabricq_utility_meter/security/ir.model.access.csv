@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_meter_user,meter user,model_fabricq_meter,fabricq_utility_base.group_fabricq_utility_user,1,1,1,0
+access_meter_manager,meter manager,model_fabricq_meter,fabricq_utility_base.group_fabricq_utility_manager,1,1,1,1
+access_reading_user,reading user,model_fabricq_meter_reading,fabricq_utility_base.group_fabricq_utility_user,1,1,1,0
+access_reading_manager,reading manager,model_fabricq_meter_reading,fabricq_utility_base.group_fabricq_utility_manager,1,1,1,1

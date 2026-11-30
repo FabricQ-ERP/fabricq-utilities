@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="service_water" model="fabricq.utility.service">
+        <field name="name">Water supply</field>
+        <field name="code">WATER</field>
+        <field name="sequence">10</field>
+        <field name="uom_id" ref="uom.product_uom_cubic_meter"/>
+    </record>
+    <record id="service_wastewater" model="fabricq.utility.service">
+        <field name="name">Wastewater</field>
+        <field name="code">WASTEWATER</field>
+        <field name="sequence">20</field>
+        <field name="uom_id" ref="uom.product_uom_cubic_meter"/>
+    </record>
+</odoo>

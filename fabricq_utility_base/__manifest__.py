@@ -1,0 +1,20 @@
+{
+    "name": "FabricQ Utilities: Base",
+    "summary": "Service points, utility services and shared settings for FabricQ Utilities.",
+    "version": "19.0.0.1.0",
+    "category": "FabricQ Utilities",
+    "author": "FabricQ",
+    "website": "https://github.com/FabricQ-ERP/fabricq-utilities",
+    "license": "LGPL-3",
+    "depends": ["base", "mail", "uom"],
+    "data": [
+        "security/fabricq_utility_security.xml",
+        "security/ir.model.access.csv",
+        "data/fabricq_utility_service_data.xml",
+        "views/fabricq_utility_service_views.xml",
+        "views/fabricq_service_point_views.xml",
+        "views/fabricq_utility_menus.xml",
+    ],
+    "installable": True,
+    "application": True,
+}

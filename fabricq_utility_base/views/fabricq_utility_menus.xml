@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_fabricq_utility_root" name="Utilities" sequence="40"
+              groups="group_fabricq_utility_user" web_icon="fabricq_utility_base,static/description/icon.png"/>
+    <menuitem id="menu_fabricq_utility_customers" name="Customers" parent="menu_fabricq_utility_root" sequence="10"/>
+    <menuitem id="menu_fabricq_service_point" action="fabricq_service_point_action"
+              parent="menu_fabricq_utility_customers" sequence="10"/>
+    <menuitem id="menu_fabricq_utility_config" name="Configuration" parent="menu_fabricq_utility_root"
+              sequence="90" groups="group_fabricq_utility_manager"/>
+    <menuitem id="menu_fabricq_utility_service" action="fabricq_utility_service_action"
+              parent="menu_fabricq_utility_config" sequence="10"/>
+</odoo>

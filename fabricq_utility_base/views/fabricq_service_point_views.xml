@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fabricq_service_point_view_list" model="ir.ui.view">
+        <field name="name">fabricq.service.point.list</field>
+        <field name="model">fabricq.service.point</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="street"/>
+                <field name="city"/>
+                <field name="service_ids" widget="many2many_tags"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+    <record id="fabricq_service_point_view_form" model="ir.ui.view">
+        <field name="name">fabricq.service.point.form</field>
+        <field name="model">fabricq.service.point</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. SP-000123"/></h1>
+                    </div>
+                    <group>
+                        <group string="Customer">
+                            <field name="partner_id"/>
+                            <field name="service_ids" widget="many2many_tags"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                        <group string="Location">
+                            <field name="street"/>
+                            <field name="zip"/>
+                            <field name="city"/>
+                            <field name="cadastral_number"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Notes" name="notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="fabricq_service_point_view_search" model="ir.ui.view">
+        <field name="name">fabricq.service.point.search</field>
+        <field name="model">fabricq.service.point</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="street"/>
+                <field name="city"/>
+                <field name="cadastral_number"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="group_city" string="City" context="{'group_by': 'city'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="fabricq_service_point_action" model="ir.actions.act_window">
+        <field name="name">Service Points</field>
+        <field name="res_model">fabricq.service.point</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

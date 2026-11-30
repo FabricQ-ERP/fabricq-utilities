@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fabricq_service_point_view_form_meter" model="ir.ui.view">
+        <field name="name">fabricq.service.point.form.meter</field>
+        <field name="model">fabricq.service.point</field>
+        <field name="inherit_id" ref="fabricq_utility_base.fabricq_service_point_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Meters" name="meters">
+                    <field name="meter_ids" context="{'default_service_point_id': id}">
+                        <list>
+                            <field name="name"/>
+                            <field name="service_id"/>
+                            <field name="last_reading_date"/>
+                            <field name="last_reading_value"/>
+                            <field name="state" widget="badge"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

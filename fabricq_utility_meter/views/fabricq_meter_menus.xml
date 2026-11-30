@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_fabricq_metering" name="Metering" parent="fabricq_utility_base.menu_fabricq_utility_root" sequence="20"/>
+    <menuitem id="menu_fabricq_meter" action="fabricq_meter_action" parent="menu_fabricq_metering" sequence="10"/>
+    <menuitem id="menu_fabricq_meter_reading" action="fabricq_meter_reading_action" parent="menu_fabricq_metering" sequence="20"/>
+</odoo>

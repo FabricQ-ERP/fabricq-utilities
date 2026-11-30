@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fabricq_meter_view_list" model="ir.ui.view">
+        <field name="name">fabricq.meter.list</field>
+        <field name="model">fabricq.meter</field>
+        <field name="arch" type="xml">
+            <list decoration-warning="verification_due">
+                <field name="name"/>
+                <field name="service_point_id"/>
+                <field name="partner_id" optional="show"/>
+                <field name="service_id"/>
+                <field name="meter_type" optional="show"/>
+                <field name="last_reading_date"/>
+                <field name="last_reading_value"/>
+                <field name="next_verification_date"/>
+                <field name="verification_due" column_invisible="True"/>
+                <field name="state" widget="badge" decoration-success="state == 'installed'" decoration-muted="state == 'removed'"/>
+            </list>
+        </field>
+    </record>
+    <record id="fabricq_meter_view_form" model="ir.ui.view">
+        <field name="name">fabricq.meter.form</field>
+        <field name="model">fabricq.meter</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_install" string="Install" type="object" class="btn-primary" invisible="state == 'installed'"/>
+                    <button name="action_remove" string="Remove" type="object" invisible="state != 'installed'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_readings" type="object" class="oe_stat_button" icon="fa-tachometer">
+                            <field name="reading_count" widget="statinfo" string="Readings"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Verification due" bg_color="text-bg-warning" invisible="not verification_due"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. 21-123456"/></h1>
+                    </div>
+                    <group>
+                        <group string="Installation">
+                            <field name="service_point_id"/>
+                            <field name="partner_id"/>
+                            <field name="service_id"/>
+                            <field name="meter_type"/>
+                            <field name="installed_date"/>
+                            <field name="removed_date" invisible="state != 'removed'"/>
+                        </group>
+                        <group string="Register &amp; verification">
+                            <field name="digits"/>
+                            <field name="verification_date"/>
+                            <field name="verification_interval_years"/>
+                            <field name="next_verification_date"/>
+                            <field name="last_reading_value"/>
+                            <field name="last_reading_date"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="verification_due" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Readings" name="readings">
+                            <field name="reading_ids" context="{'default_meter_id': id}">
+                                <list decoration-danger="anomaly" decoration-muted="state == 'rejected'">
+                                    <field name="date"/>
+                                    <field name="value"/>
+                                    <field name="consumption"/>
+                                    <field name="source"/>
+                                    <field name="anomaly"/>
+                                    <field name="state" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="fabricq_meter_view_search" model="ir.ui.view">
+        <field name="name">fabricq.meter.search</field>
+        <field name="model">fabricq.meter</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="service_point_id"/>
+                <field name="partner_id"/>
+                <filter name="installed" string="Installed" domain="[('state', '=', 'installed')]"/>
+                <filter name="verification_due" string="Verification Due" domain="[('verification_due', '=', True)]"/>
+                <group>
+                    <filter name="group_service" string="Service" context="{'group_by': 'service_id'}"/>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="fabricq_meter_action" model="ir.actions.act_window">
+        <field name="name">Meters</field>
+        <field name="res_model">fabricq.meter</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

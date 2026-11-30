@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_service_user,service user,model_fabricq_utility_service,group_fabricq_utility_user,1,0,0,0
+access_service_manager,service manager,model_fabricq_utility_service,group_fabricq_utility_manager,1,1,1,1
+access_service_point_user,service point user,model_fabricq_service_point,group_fabricq_utility_user,1,1,1,0
+access_service_point_manager,service point manager,model_fabricq_service_point,group_fabricq_utility_manager,1,1,1,1
