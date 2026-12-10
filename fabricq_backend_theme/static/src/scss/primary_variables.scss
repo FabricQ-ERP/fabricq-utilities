@@ -1,0 +1,14 @@
+// FabricQ palette (matches fabricq.org)
+$fq-navy: #14213D;
+$fq-blue: #24477A;
+$fq-teal: #2F7D78;
+
+$o-community-color: $fq-blue;
+$o-brand-odoo: $fq-blue;
+$o-brand-primary: $fq-blue;
+$o-navbar-background: $fq-navy;
+$o-navbar-border-bottom: 1px solid darken($fq-navy, 4%);
+$o-navbar-entry-bg--hover: rgba(white, .08);
+
+$o-font-family-sans-serif: ("IBM Plex Sans", -apple-system, "Segoe UI", Roboto, Arial, sans-serif);
+$o-headings-font-family: $o-font-family-sans-serif;

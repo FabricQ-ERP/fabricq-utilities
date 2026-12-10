@@ -1,0 +1,10 @@
+// Quieter, denser business look
+.o_main_navbar {
+    .o_menu_brand { font-weight: 600; letter-spacing: -.005em; }
+    .o_menu_sections .dropdown-toggle, .o_menu_sections > a { font-weight: 500; }
+}
+.o_control_panel .o_breadcrumb .active { font-weight: 600; }
+.o_list_renderer .o_list_table thead th { font-weight: 600; color: $o-gray-700; }
+.o_list_renderer .o_data_row:hover > td { background-color: rgba($o-brand-primary, .04); }
+.o_form_view .o_form_sheet_bg { background-color: #F4F6F9; }
+.o_form_view .o_form_sheet { border-radius: 4px; }
