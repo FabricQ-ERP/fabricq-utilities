@@ -1,7 +1,7 @@
 {
     "name": "FabricQ Backend Theme",
     "summary": "FabricQ look for the Odoo backend: navy navigation bar, IBM Plex Sans, calmer colours",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Themes/Backend",
     "author": "FabricQ",
     "website": "https://fabricq.org",
