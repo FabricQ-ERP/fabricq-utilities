@@ -33,7 +33,7 @@
 }
 .o_fq_ws_tiles {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     background: #fff;
     border: 1px solid #CFD7D2;
     border-radius: 6px;
