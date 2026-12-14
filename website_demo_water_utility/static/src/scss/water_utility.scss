@@ -361,6 +361,8 @@
     .wu-contact-grid { grid-template-columns: 1fr; }
     .wu-check-row { flex-direction: column; }
     .wu-figures { grid-template-columns: 1fr; }
+    .wu-board-head { flex-direction: column; align-items: flex-start; gap: 6px; }
+    .wu-board-head h2 { font-size: 1.15rem; }
 }
 @media (prefers-reduced-motion: reduce) {
     .wu-live-dot { animation: none; }
@@ -375,7 +377,7 @@
     font-family: "Inter", system-ui, sans-serif;
     font-size: 0.95rem;
     line-height: 1.6;
-    a { color: #fff; text-decoration: none; &:hover { text-decoration: underline; text-underline-offset: 3px; } }
+    a { color: #fff !important; text-decoration: none; &:hover { text-decoration: underline; text-underline-offset: 3px; } }
     ul { list-style: none; padding: 0; margin: 0; li { margin-bottom: 8px; } }
     p { margin: 0 0 8px; }
 }
