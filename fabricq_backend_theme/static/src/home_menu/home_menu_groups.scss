@@ -1,10 +1,12 @@
 // Grouped home screen across the full width
 .o_home_menu > .container {
-    max-width: 1680px;
+    max-width: 1760px !important;
+    padding-left: 16px;
+    padding-right: 16px;
 }
 .o_fq_app_groups {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
     gap: 20px 24px;
     padding-bottom: 48px;
 }
@@ -34,7 +36,15 @@
 .o_fq_app_cell {
     margin-bottom: 8px;
     .o_app_icon { width: 56px; height: 56px; }
-    .o_caption { font-size: 0.8rem; }
+    .o_caption.text-truncate {
+        font-size: 0.8rem;
+        line-height: 1.2;
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+        min-height: 2.4em;
+        overflow-wrap: anywhere;
+    }
 }
 @media (max-width: 575.98px) {
     .o_fq_app_groups { grid-template-columns: 1fr; }
