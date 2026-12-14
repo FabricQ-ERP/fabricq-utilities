@@ -2,21 +2,21 @@
 <templates xml:space="preserve">
     <t t-name="fabricq_workspace.Workspace">
         <div class="o_action o_fq_workspace">
-            <div class="o_fq_ws_inner" t-if="data">
+            <div class="o_fq_ws_inner" t-if="this.data">
                 <header class="o_fq_ws_head">
                     <div>
                         <h1>Mana darba vieta</h1>
-                        <p><t t-out="data.user"/>, <t t-out="data.date"/></p>
+                        <p><t t-out="this.data.user"/>, <t t-out="this.data.date"/></p>
                     </div>
-                    <div class="o_fq_ws_quick" t-if="data.quick.length">
-                        <button t-foreach="data.quick" t-as="item" t-key="item.label"
+                    <div class="o_fq_ws_quick" t-if="this.data.quick.length">
+                        <button t-foreach="this.data.quick" t-as="item" t-key="item.label"
                                 class="btn" t-att-class="item_first ? 'btn-primary' : 'btn-secondary'"
                                 t-on-click="() => this.openQuick(item)">
                             <t t-out="item.label"/>
                         </button>
                     </div>
                 </header>
-                <section class="o_fq_ws_section" t-foreach="data.sections" t-as="sec" t-key="sec.title">
+                <section class="o_fq_ws_section" t-foreach="this.data.sections" t-as="sec" t-key="sec.title">
                     <h2 t-out="sec.title"/>
                     <div class="o_fq_ws_tiles">
                         <button t-foreach="sec.tiles" t-as="tile" t-key="tile.label"
