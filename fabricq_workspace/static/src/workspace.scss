@@ -1,8 +1,10 @@
 // Mana darba vieta — same ink / cobalt / paper palette as the FabricQ theme and the demo website
+.o_action_manager > .o_action.o_fq_workspace,
 .o_fq_workspace {
+    display: block !important;
     background: #F7F6F0;
     height: 100%;
-    overflow: auto;
+    overflow-y: auto !important;
     color: #0F2E3A;
 }
 .o_fq_ws_inner {
