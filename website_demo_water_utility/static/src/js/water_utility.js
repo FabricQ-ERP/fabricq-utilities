@@ -1,11 +1,9 @@
 /** @odoo-module **/
-// Demo water utility homepage: today's date in the status board and the planned-works address filter.
+// Demo water utility homepage: planned-works address filter (no DOM text changes, so Website Builder saves stay clean).
 function initWaterUtility() {
     const root = document.querySelector(".o_water_utility");
     if (!root || root.dataset.wuReady) return;
     root.dataset.wuReady = "1";
-    const today = new Date().toLocaleDateString("lv-LV", { day: "numeric", month: "long", year: "numeric" });
-    root.querySelectorAll("[data-wu-today]").forEach((el) => { el.textContent = today; });
 
     const input = root.querySelector("#wu-address");
     const rows = [...root.querySelectorAll(".wu-works tbody tr")];

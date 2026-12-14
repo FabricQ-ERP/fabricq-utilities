@@ -3,6 +3,7 @@
     <template id="water_utility_homepage" inherit_id="website.homepage" name="Water Utility Homepage">
         <xpath expr="//div[@id='wrap']" position="replace">
             <div id="wrap" class="o_water_utility">
+                <t t-set="wu_d" t-value="datetime.date.today()"/><t t-set="wu_m" t-value="['janvāris','februāris','marts','aprīlis','maijs','jūnijs','jūlijs','augusts','septembris','oktobris','novembris','decembris']"/>
                 <link rel="preconnect" href="https://fonts.googleapis.com"/>
                 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&amp;family=Inter:wght@400;500;600&amp;display=swap"/>
 
@@ -11,8 +12,8 @@
                     <div class="container">
                         <div class="wu-hero-grid">
                             <div class="wu-hero-copy">
-                                <p class="wu-overline">Demo Ūdenssaimniecība SIA</p>
-                                <h1>Ūdens jūsu krānā ir pārbaudīts arī šodien.</h1>
+                                <p class="wu-overline">Ūdenssaimniecība X</p>
+                                <h1>Ūdens apgāde</h1>
                                 <p class="wu-lead">Mēs apgādājam pilsētu ar dzeramo ūdeni un savācam notekūdeņus visu diennakti. Šeit varat uzzināt, vai jūsu adresē plānoti darbi, nodot skaitītāja rādījumu un ziņot par bojājumu.</p>
                                 <form class="wu-check" action="#darbi" role="search">
                                     <label for="wu-address">Pārbaudiet savu adresi</label>
@@ -38,7 +39,7 @@
                         <div class="wu-status-grid">
                             <div class="wu-status-title">
                                 <h2 id="wu-board-title">Tīkla stāvoklis</h2>
-                                <span class="wu-live"><span class="wu-live-dot" aria-hidden="true"></span><span data-wu-today="1">šodien</span></span>
+                                <span class="wu-live"><span class="wu-live-dot" aria-hidden="true"></span><span t-esc="'%s. gada %s. %s' % (wu_d.year, wu_d.day, wu_m[wu_d.month - 1])"/></span>
                             </div>
                             <div class="wu-status-cell">
                                 <p>Dzeramā ūdens kvalitāte</p>
@@ -123,7 +124,7 @@
                             <div class="wu-section-head wu-section-head-stack">
                                 <h2>Ūdens kvalitāte</h2>
                                 <p>Ūdeni pārbaudām akreditētā laboratorijā gan attīrīšanas stacijā, gan pie patērētājiem. Tabulā redzams pēdējā parauga rezultāts salīdzinājumā ar dzeramā ūdens normatīviem.</p>
-                                <p class="wu-note">Paraugs ņemts <span data-wu-today="1">šodien</span>, ūdens attīrīšanas stacijas izejā.</p>
+                                <p class="wu-note">Paraugs ņemts <span t-esc="'%s. gada %s. %s' % (wu_d.year, wu_d.day, wu_m[wu_d.month - 1])"/>, ūdens attīrīšanas stacijas izejā.</p>
                             </div>
                             <div class="wu-table-wrap">
                                 <table class="wu-table wu-params">
