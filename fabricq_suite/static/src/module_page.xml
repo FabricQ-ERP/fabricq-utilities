@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="fabricq_suite.ModulePage">
+        <div class="o_action o_fq_module_page">
+            <div class="o_fq_mp_inner">
+                <p class="o_fq_mp_brand">FabricQ nozares modulis</p>
+                <h1 t-out="this.p.title"/>
+                <p class="o_fq_mp_desc" t-out="this.p.description"/>
+                <dl class="o_fq_mp_facts">
+                    <div><dt>Statuss</dt><dd>Izstrādē</dd></div>
+                    <div><dt>Iepirkuma prasības</dt><dd t-out="this.p.requirements"/></div>
+                </dl>
+            </div>
+        </div>
+    </t>
+</templates>

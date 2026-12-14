@@ -1,0 +1,27 @@
+.o_action_manager > .o_action.o_fq_module_page,
+.o_fq_module_page {
+    display: block !important;
+    overflow-y: auto !important;
+    height: 100%;
+    background: #F7F6F0;
+    color: #0F2E3A;
+}
+.o_fq_mp_inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 32px;
+    h1 { font-size: 2rem; font-weight: 600; margin: 0 0 16px; color: #0F2E3A; }
+}
+.o_fq_mp_brand { color: #245397; font-weight: 600; margin-bottom: 12px; }
+.o_fq_mp_desc { font-size: 1.05rem; line-height: 1.6; color: #3E5964; margin-bottom: 32px; }
+.o_fq_mp_facts {
+    margin: 0;
+    background: #fff;
+    border: 1px solid #CFD7D2;
+    border-left: 3px solid #245397;
+    border-radius: 6px;
+    > div { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 14px 20px; border-top: 1px solid #E4E8E2; }
+    > div:first-child { border-top: 0; }
+    dt { font-weight: 600; }
+    dd { margin: 0; color: #3E5964; }
+}
