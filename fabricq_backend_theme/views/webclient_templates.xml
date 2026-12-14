@@ -2,7 +2,8 @@
 <odoo>
     <!-- Login page: no "Powered by" footer -->
     <template id="login_layout_fabricq" inherit_id="web.login_layout">
-        <xpath expr="//t[@t-set='body_classname']" position="after">
+        <!-- Odoo 20: body_classname is passed to t-call; anchor on the head t-set instead -->
+        <xpath expr="//t[@t-set='head']" position="after">
             <t t-set="disable_footer" t-value="True"/>
         </xpath>
     </template>
