@@ -2,29 +2,29 @@
 <templates xml:space="preserve">
     <t t-name="fabricq_workspace.Workspace">
         <div class="o_action o_fq_workspace">
-            <div class="o_fq_ws_inner" t-if="state.data">
+            <div class="o_fq_ws_inner" t-if="data">
                 <header class="o_fq_ws_head">
                     <div>
                         <h1>Mana darba vieta</h1>
-                        <p><t t-esc="state.data.user"/>, <t t-esc="state.data.date"/></p>
+                        <p><t t-out="data.user"/>, <t t-out="data.date"/></p>
                     </div>
-                    <div class="o_fq_ws_quick" t-if="state.data.quick.length">
-                        <button t-foreach="state.data.quick" t-as="item" t-key="item.label"
+                    <div class="o_fq_ws_quick" t-if="data.quick.length">
+                        <button t-foreach="data.quick" t-as="item" t-key="item.label"
                                 class="btn" t-att-class="item_first ? 'btn-primary' : 'btn-secondary'"
                                 t-on-click="() => this.openQuick(item)">
-                            <t t-esc="item.label"/>
+                            <t t-out="item.label"/>
                         </button>
                     </div>
                 </header>
-                <section class="o_fq_ws_section" t-foreach="state.data.sections" t-as="sec" t-key="sec.title">
-                    <h2 t-esc="sec.title"/>
+                <section class="o_fq_ws_section" t-foreach="data.sections" t-as="sec" t-key="sec.title">
+                    <h2 t-out="sec.title"/>
                     <div class="o_fq_ws_tiles">
                         <button t-foreach="sec.tiles" t-as="tile" t-key="tile.label"
                                 class="o_fq_ws_tile"
                                 t-att-class="{'o_fq_attn': tile.attention and tile.count, 'o_fq_zero': !tile.count}"
                                 t-on-click="() => this.openTile(tile)">
-                            <span class="o_fq_ws_count" t-esc="tile.count"/>
-                            <span class="o_fq_ws_label" t-esc="tile.label"/>
+                            <span class="o_fq_ws_count" t-out="tile.count"/>
+                            <span class="o_fq_ws_label" t-out="tile.label"/>
                         </button>
                     </div>
                 </section>

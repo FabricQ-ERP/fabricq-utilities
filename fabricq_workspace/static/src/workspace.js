@@ -1,21 +1,20 @@
 /** @odoo-module **/
-import { Component, onWillStart, useState } from "@odoo/owl";
+import { Component, onWillStart, useProps } from "@odoo/owl";
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
+import { standardActionServiceProps } from "@web/webclient/actions/action_plugin";
 
 export class FabricqWorkspace extends Component {
     static template = "fabricq_workspace.Workspace";
-    static props = ["*"];
+    props = useProps(standardActionServiceProps);
 
     setup() {
         this.orm = useService("orm");
         this.action = useService("action");
-        this.state = useState({ data: null });
-        onWillStart(() => this.load());
-    }
-
-    async load() {
-        this.state.data = await this.orm.call("res.users", "fabricq_workspace_data", []);
+        this.data = null;
+        onWillStart(async () => {
+            this.data = await this.orm.call("res.users", "fabricq_workspace_data", []);
+        });
     }
 
     openTile(tile) {
