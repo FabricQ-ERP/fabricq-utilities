@@ -175,4 +175,41 @@
             </div>
         </xpath>
     </template>
+    <template id="water_utility_footer" inherit_id="website.footer_custom" name="Water Utility Footer" priority="99">
+        <xpath expr="//div[@id='footer']" position="replace">
+            <div id="footer" class="wu-footer" t-ignore="true" t-if="not no_footer">
+                <div class="container">
+                    <div class="wu-footer-grid">
+                        <div>
+                            <p class="wu-footer-name">Demo Ūdenssaimniecība SIA</p>
+                            <p>Dzeramā ūdens apgāde un notekūdeņu savākšana pilsētā un tās apkaimēs.</p>
+                        </div>
+                        <div>
+                            <p class="wu-footer-title">Klientiem</p>
+                            <ul>
+                                <li><a href="/my">Klienta portāls</a></li>
+                                <li><a href="/helpdesk">Ziņot par bojājumu</a></li>
+                                <li><a href="/appointment">Pieteikt konsultāciju</a></li>
+                                <li><a href="/#darbi">Plānotie darbi</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="wu-footer-title">Kontakti</p>
+                            <ul>
+                                <li>Avārijas dienests: <a href="tel:+37160000000">+371 6000 0000</a></li>
+                                <li>Klientu centrs: <a href="tel:+37160000001">+371 6000 0001</a></li>
+                                <li><a href="mailto:klienti@udens.demo">klienti@udens.demo</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="wu-footer-title">Darbiniekiem</p>
+                            <ul>
+                                <li><a href="/web/login">Ieiet sistēmā</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </template>
 </odoo>
