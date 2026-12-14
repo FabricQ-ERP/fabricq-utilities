@@ -1,7 +1,7 @@
 {
     "name": "FabricQ Backend Theme",
     "summary": "FabricQ look for the Odoo backend: FabricQ blue accents and IBM Plex Sans, line app icons and a plain home screen on the standard Odoo layout",
-    "version": "20.0.1.2.3",
+    "version": "20.0.1.2.4",
     "category": "Themes/Backend",
     "author": "FabricQ",
     "website": "https://fabricq.org",
