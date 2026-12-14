@@ -1,7 +1,7 @@
 {
     "name": "FabricQ Utilities: Linear asset lifecycle",
     "summary": "Pipe sections, pump stations and plant equipment from commissioning to replacement, linked to GIS.",
-    "version": "19.0.0.1.0",
+    "version": "20.0.0.1.0",
     "category": "FabricQ Utilities",
     "author": "FabricQ",
     "website": "https://github.com/FabricQ-ERP/fabricq-utilities",
