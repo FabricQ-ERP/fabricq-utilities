@@ -12,6 +12,7 @@ body.o_home_menu_background {
     background: #F7F6F0 !important;
 }
 .o_home_menu {
+    .o_app .o_app_icon { padding: 0 !important; background: #fff !important; }
     .o_app .o_caption { color: #0F2E3A; font-weight: 500; text-shadow: none; }
     .o_app:hover .o_app_icon, .o_app:focus .o_app_icon { box-shadow: 0 0 0 1px #245397, 0 6px 16px -8px rgba(15, 46, 58, .35); }
 }
