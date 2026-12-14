@@ -1,0 +1,41 @@
+// Grouped home screen across the full width
+.o_home_menu > .container {
+    max-width: 1680px;
+}
+.o_fq_app_groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 20px 24px;
+    padding-bottom: 48px;
+}
+.o_fq_app_group {
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid #DDE2DC;
+    border-radius: 8px;
+    padding: 14px 14px 6px;
+}
+.o_fq_app_group_title {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #3E5964;
+    margin: 0 4px 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #E4E8E2;
+}
+.o_fq_app_group.fq-industry {
+    background: rgba(227, 235, 246, 0.55);
+    border-color: #C9D6EA;
+    .o_fq_app_group_title { color: #245397; border-bottom-color: #C9D6EA; }
+}
+.o_fq_app_group_apps {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+}
+.o_fq_app_cell {
+    margin-bottom: 8px;
+    .o_app_icon { width: 56px; height: 56px; }
+    .o_caption { font-size: 0.8rem; }
+}
+@media (max-width: 575.98px) {
+    .o_fq_app_groups { grid-template-columns: 1fr; }
+}
