@@ -6,7 +6,7 @@
                 <link rel="preconnect" href="https://fonts.googleapis.com"/>
                 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&amp;family=Inter:wght@400;500;600&amp;display=swap"/>
 
-                <!-- Hero: what a resident needs first: is my water fine, and is anything happening at my address -->
+                <!-- Hero: headline and address check, with the waterworks illustration -->
                 <section class="wu-hero">
                     <div class="container">
                         <div class="wu-hero-grid">
@@ -22,32 +22,42 @@
                                     </div>
                                 </form>
                             </div>
+                            <figure class="wu-hero-art">
+                                <img src="/website_demo_water_utility/static/src/img/waterworks.webp"
+                                     srcset="/website_demo_water_utility/static/src/img/waterworks-900.webp 900w, /website_demo_water_utility/static/src/img/waterworks.webp 1536w"
+                                     sizes="(max-width: 991px) 100vw, 60vw" width="1536" height="1024"
+                                     alt="Griezumā attēlota ūdenssūkņu stacija ar sūkņiem, cauruļvadiem un nostādināšanas baseinu upes krastā"/>
+                            </figure>
+                        </div>
+                    </div>
+                </section>
 
-                            <aside class="wu-board" aria-labelledby="wu-board-title">
-                                <div class="wu-board-head">
-                                    <h2 id="wu-board-title">Tīkla stāvoklis</h2>
-                                    <span class="wu-live"><span class="wu-live-dot" aria-hidden="true"></span><span data-wu-today="1">šodien</span></span>
-                                </div>
-                                <dl class="wu-board-list">
-                                    <div class="wu-board-row">
-                                        <dt>Dzeramā ūdens kvalitāte</dt>
-                                        <dd><span class="wu-tag wu-tag-ok">Atbilst normatīviem</span></dd>
-                                    </div>
-                                    <div class="wu-board-row">
-                                        <dt>Spiediens ūdensvadā</dt>
-                                        <dd><span class="wu-tag wu-tag-ok">Normāls</span></dd>
-                                    </div>
-                                    <div class="wu-board-row">
-                                        <dt>Avārijas</dt>
-                                        <dd><span class="wu-tag wu-tag-warn">1 novēršana</span><small>Imanta, ūdens atslēgts līdz 18.00</small></dd>
-                                    </div>
-                                    <div class="wu-board-row">
-                                        <dt>Plānotie darbi šonedēļ</dt>
-                                        <dd><a href="#darbi">6 adreses</a></dd>
-                                    </div>
-                                </dl>
-                                <p class="wu-board-foot">Avārijas dienests strādā visu diennakti: <a href="tel:+37160000000">+371 6000 0000</a></p>
-                            </aside>
+                <!-- Network status strip -->
+                <section class="wu-status" aria-labelledby="wu-board-title">
+                    <div class="container">
+                        <div class="wu-status-grid">
+                            <div class="wu-status-title">
+                                <h2 id="wu-board-title">Tīkla stāvoklis</h2>
+                                <span class="wu-live"><span class="wu-live-dot" aria-hidden="true"></span><span data-wu-today="1">šodien</span></span>
+                            </div>
+                            <div class="wu-status-cell">
+                                <p>Dzeramā ūdens kvalitāte</p>
+                                <span class="wu-tag wu-tag-ok">Atbilst normatīviem</span>
+                            </div>
+                            <div class="wu-status-cell">
+                                <p>Spiediens ūdensvadā</p>
+                                <span class="wu-tag wu-tag-ok">Normāls</span>
+                            </div>
+                            <div class="wu-status-cell">
+                                <p>Avārijas</p>
+                                <span class="wu-tag wu-tag-warn">1 novēršana</span>
+                                <small>Imanta, ūdens atslēgts līdz 18.00</small>
+                            </div>
+                            <div class="wu-status-cell">
+                                <p>Plānotie darbi šonedēļ</p>
+                                <a href="#darbi">6 adreses</a>
+                                <small>Avārijas dienests: <a href="tel:+37160000000">+371 6000 0000</a></small>
+                            </div>
                         </div>
                     </div>
                 </section>
