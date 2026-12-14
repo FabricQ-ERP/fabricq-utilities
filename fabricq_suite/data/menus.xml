@@ -3,42 +3,42 @@
     <record id="action_billing" model="ir.actions.client">
         <field name="name">Ūdens norēķini</field>
         <field name="tag">fabricq_module_page</field>
-        <field name="params" eval="{'title': 'Ūdens norēķini', 'description': 'Ūdenssaimniecības pakalpojumu norēķini: tarifi, rēķinu izrakstīšana masveidā no skaitītāju rādījumiem, nokavējuma procenti un apjomu atskaites.', 'requirements': 'FUN-040, FUN-048, FUN-069, FUN-070, FUN-071'}"/>
+        <field name="params" eval="{'title': 'Ūdens norēķini', 'description': 'Ūdenssaimniecības pakalpojumu norēķini: tarifi, rēķinu izrakstīšana masveidā no skaitītāju rādījumiem, nokavējuma procenti un apjomu atskaites.'}"/>
     </record>
     <menuitem id="menu_billing" name="Ūdens norēķini" action="action_billing" sequence="10"
               web_icon="fabricq_suite,static/src/img/receipt-text.svg" groups="base.group_user"/>
     <record id="action_payplans" model="ir.actions.client">
         <field name="name">Maksājumu plāni</field>
         <field name="tag">fabricq_module_page</field>
-        <field name="params" eval="{'title': 'Maksājumu plāni', 'description': 'Vienošanās ar klientu par parāda samaksu daļās: grafiks, izpildes kontrole un sasaiste ar atgādinājumiem.', 'requirements': 'FUN-050, FUN-051, FUN-052, FUN-065'}"/>
+        <field name="params" eval="{'title': 'Maksājumu plāni', 'description': 'Vienošanās ar klientu par parāda samaksu daļās: grafiks, izpildes kontrole un sasaiste ar atgādinājumiem.'}"/>
     </record>
     <menuitem id="menu_payplans" name="Maksājumu plāni" action="action_payplans" sequence="11"
               web_icon="fabricq_suite,static/src/img/hand-coins.svg" groups="base.group_user"/>
     <record id="action_network" model="ir.actions.client">
         <field name="name">Tīkls un objekti</field>
         <field name="tag">fabricq_module_page</field>
-        <field name="params" eval="{'title': 'Tīkls un objekti', 'description': 'Ūdensvada un kanalizācijas tīkla objektu hierarhija: stacijas, posmi, lineārie aktīvi, nekustamie īpašumi un to sasaiste ar iekārtām un apkopi.', 'requirements': 'FUN-280, FUN-286, FUN-295, FUN-297, FUN-298, FUN-300, FUN-301, FUN-313, FUN-314, FUN-338'}"/>
+        <field name="params" eval="{'title': 'Tīkls un objekti', 'description': 'Ūdensvada un kanalizācijas tīkla objektu hierarhija: stacijas, posmi, lineārie aktīvi, nekustamie īpašumi un to sasaiste ar iekārtām un apkopi.'}"/>
     </record>
     <menuitem id="menu_network" name="Tīkls un objekti" action="action_network" sequence="12"
               web_icon="fabricq_suite,static/src/img/waypoints.svg" groups="base.group_user"/>
     <record id="action_contracts" model="ir.actions.client">
         <field name="name">Līgumu reģistrs</field>
         <field name="tag">fabricq_module_page</field>
-        <field name="params" eval="{'title': 'Līgumu reģistrs', 'description': 'Visu uzņēmuma līgumu reģistrs: līguma kartiņa, termiņi, summas, grozījumi, izpilde un automātiski atgādinājumi pirms termiņiem.', 'requirements': 'FUN-438–FUN-445, FUN-456, FUN-472–FUN-474'}"/>
+        <field name="params" eval="{'title': 'Līgumu reģistrs', 'description': 'Visu uzņēmuma līgumu reģistrs: līguma kartiņa, termiņi, summas, grozījumi, izpilde un automātiski atgādinājumi pirms termiņiem.'}"/>
     </record>
     <menuitem id="menu_contracts" name="Līgumu reģistrs" action="action_contracts" sequence="13"
               web_icon="fabricq_suite,static/src/img/file-pen-line.svg" groups="base.group_user"/>
     <record id="action_procplan" model="ir.actions.client">
         <field name="name">Iepirkumu plāns</field>
         <field name="tag">fabricq_module_page</field>
-        <field name="params" eval="{'title': 'Iepirkumu plāns', 'description': 'Iepirkuma kartiņa (procedūra, CPV kods, statuss, dokumenti) un gada iepirkumu plāns ar sasaisti ar budžetu.', 'requirements': 'FUN-347, FUN-351, FUN-357, FUN-362, FUN-365–FUN-368, FUN-370'}"/>
+        <field name="params" eval="{'title': 'Iepirkumu plāns', 'description': 'Iepirkuma kartiņa (procedūra, CPV kods, statuss, dokumenti) un gada iepirkumu plāns ar sasaisti ar budžetu.'}"/>
     </record>
     <menuitem id="menu_procplan" name="Iepirkumu plāns" action="action_procplan" sequence="14"
               web_icon="fabricq_suite,static/src/img/clipboard-list.svg" groups="base.group_user"/>
     <record id="action_invest" model="ir.actions.client">
         <field name="name">Investīciju plāns</field>
         <field name="tag">fabricq_module_page</field>
-        <field name="params" eval="{'title': 'Investīciju plāns', 'description': 'Investīciju projektu plāns ar finansējumu pa gadiem un izpildes pārskatu.', 'requirements': 'FUN-376, FUN-399'}"/>
+        <field name="params" eval="{'title': 'Investīciju plāns', 'description': 'Investīciju projektu plāns ar finansējumu pa gadiem un izpildes pārskatu.'}"/>
     </record>
     <menuitem id="menu_invest" name="Investīciju plāns" action="action_invest" sequence="15"
               web_icon="fabricq_suite,static/src/img/chart-gantt.svg" groups="base.group_user"/>

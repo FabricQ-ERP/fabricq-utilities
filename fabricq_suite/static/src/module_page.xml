@@ -8,7 +8,6 @@
                 <p class="o_fq_mp_desc" t-out="this.p.description"/>
                 <dl class="o_fq_mp_facts">
                     <div><dt>Statuss</dt><dd>Izstrādē</dd></div>
-                    <div><dt>Iepirkuma prasības</dt><dd t-out="this.p.requirements"/></div>
                 </dl>
             </div>
         </div>
