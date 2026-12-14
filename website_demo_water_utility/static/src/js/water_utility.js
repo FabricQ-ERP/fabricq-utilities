@@ -1,27 +1,37 @@
 /** @odoo-module **/
+// Demo water utility homepage: today's date in the status board and the planned-works address filter.
+function initWaterUtility() {
+    const root = document.querySelector(".o_water_utility");
+    if (!root || root.dataset.wuReady) return;
+    root.dataset.wuReady = "1";
+    const today = new Date().toLocaleDateString("lv-LV", { day: "numeric", month: "long", year: "numeric" });
+    root.querySelectorAll("[data-wu-today]").forEach((el) => { el.textContent = today; });
 
-document.addEventListener("DOMContentLoaded", () => {
-    const counters = document.querySelectorAll(".o_water_utility [data-wu-count]");
-    if (!counters.length || !("IntersectionObserver" in window)) {
-        counters.forEach((el) => { el.textContent = el.dataset.wuCount; });
-        return;
-    }
-    const observer = new IntersectionObserver((entries, obs) => {
-        entries.forEach((entry) => {
-            if (!entry.isIntersecting) return;
-            const el = entry.target;
-            const target = Number(el.dataset.wuCount || 0);
-            const duration = 1100;
-            const start = performance.now();
-            const tick = (now) => {
-                const progress = Math.min((now - start) / duration, 1);
-                const eased = 1 - Math.pow(1 - progress, 3);
-                el.textContent = Math.round(target * eased).toLocaleString("lv-LV");
-                if (progress < 1) requestAnimationFrame(tick);
-            };
-            requestAnimationFrame(tick);
-            obs.unobserve(el);
+    const input = root.querySelector("#wu-address");
+    const rows = [...root.querySelectorAll(".wu-works tbody tr")];
+    const empty = root.querySelector(".wu-works-empty");
+    const filter = () => {
+        const q = (input.value || "").trim().toLocaleLowerCase("lv-LV");
+        let shown = 0;
+        rows.forEach((tr) => {
+            const hit = !q || tr.dataset.street.toLocaleLowerCase("lv-LV").includes(q);
+            tr.hidden = !hit;
+            if (hit) shown++;
         });
-    }, { threshold: 0.35 });
-    counters.forEach((el) => observer.observe(el));
-});
+        if (empty) empty.hidden = shown > 0;
+    };
+    if (input) {
+        input.addEventListener("input", filter);
+        const form = root.querySelector(".wu-check");
+        form && form.addEventListener("submit", (ev) => {
+            ev.preventDefault();
+            filter();
+            root.querySelector("#darbi").scrollIntoView({ behavior: "smooth" });
+        });
+    }
+}
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initWaterUtility);
+} else {
+    initWaterUtility();
+}

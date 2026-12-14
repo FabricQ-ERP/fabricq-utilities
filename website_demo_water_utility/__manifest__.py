@@ -1,10 +1,10 @@
 {
     "name": "Demo Water Utility Website",
-    "summary": "Bright, contemporary Odoo website for a fictional water utility",
-    "description": "A responsive water utility landing page with an animated SVG infrastructure illustration.",
+    "summary": "Public website for the fictional water utility in the FabricQ demo",
+    "description": "Latvian homepage for Demo Ūdenssaimniecība SIA: network status, self-service links to the Odoo portal and helpdesk, planned works with address filter, water quality and contacts.",
     "category": "Website/Theme",
-    "version": "20.0.1.0.0",
-    "author": "FabricQ Demo",
+    "version": "20.0.2.0.0",
+    "author": "FabricQ",
     "license": "LGPL-3",
     "depends": ["website"],
     "data": [

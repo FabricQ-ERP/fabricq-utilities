@@ -2,199 +2,176 @@
 <odoo>
     <template id="water_utility_homepage" inherit_id="website.homepage" name="Water Utility Homepage">
         <xpath expr="//div[@id='wrap']" position="replace">
-            <div id="wrap" class="oe_structure o_water_utility">
+            <div id="wrap" class="o_water_utility">
+                <link rel="preconnect" href="https://fonts.googleapis.com"/>
+                <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&amp;family=Inter:wght@400;500;600&amp;display=swap"/>
 
-                <section class="wu-hero oe_structure">
-                    <div class="container wu-hero-inner">
-                        <div class="wu-hero-copy">
-                            <div class="wu-eyebrow"><span class="wu-eyebrow-dot"></span> ŪDENS. DZĪVEI. KATRAI DIENAI.</div>
-                            <h1>Ūdens, kas<br/><span>savieno</span> mūsu dzīvi.</h1>
-                            <p class="wu-lead">Mēs rūpējamies par tīru dzeramo ūdeni, drošu infrastruktūru un vidi, kurā vēlamies dzīvot.</p>
-                            <div class="wu-actions">
-                                <a href="/contactus" class="btn wu-btn-primary">Sazināties ar mums <span aria-hidden="true">↗</span></a>
-                                <a href="#pakalpojumi" class="wu-text-link">Iepazīt mūsu pakalpojumus <span aria-hidden="true">↓</span></a>
-                            </div>
-                            <div class="wu-trust-line">
-                                <span class="wu-trust-icon">✓</span>
-                                Ik dienu rūpēs par drošu ūdensapgādi
-                            </div>
-                        </div>
-
-                        <div class="wu-hero-art" aria-label="Ilustrācija ar ūdensapgādes infrastruktūru">
-                            <div class="wu-art-glow"></div>
-                            <div class="wu-art-label wu-label-top"><span class="wu-pulse"></span> ŪDENS KVALITĀTE <b>ATBILST</b></div>
-                            <div class="wu-art-label wu-label-bottom"><span class="wu-label-icon">↗</span> Gudra infrastruktūra <b>24/7</b></div>
-                            <svg class="wu-water-art" viewBox="0 0 760 590" role="img" aria-labelledby="wu-art-title wu-art-desc">
-                                <title id="wu-art-title">Ūdens aprites un infrastruktūras ilustrācija</title>
-                                <desc id="wu-art-desc">Stilizēta ūdens attīrīšanas stacija, rezervuāri, cauruļvadi un plūstoša ūdens līnija.</desc>
-                                <defs>
-                                    <linearGradient id="wu-water" x1="0" y1="0" x2="1" y2="1">
-                                        <stop offset="0" stop-color="#35d8d0"/>
-                                        <stop offset="1" stop-color="#1685d8"/>
-                                    </linearGradient>
-                                    <linearGradient id="wu-glass" x1="0" y1="0" x2="0.9" y2="1">
-                                        <stop offset="0" stop-color="#ffffff" stop-opacity=".96"/>
-                                        <stop offset="1" stop-color="#dff8f7" stop-opacity=".72"/>
-                                    </linearGradient>
-                                    <linearGradient id="wu-building" x1="0" y1="0" x2="1" y2="1">
-                                        <stop offset="0" stop-color="#d9f4f1"/>
-                                        <stop offset="1" stop-color="#b8e7e7"/>
-                                    </linearGradient>
-                                    <filter id="wu-shadow" x="-30%" y="-30%" width="160%" height="170%">
-                                        <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#398d9b" flood-opacity=".14"/>
-                                    </filter>
-                                </defs>
-                                <circle cx="390" cy="286" r="220" fill="#dff8f6" opacity=".58"/>
-                                <circle cx="390" cy="286" r="172" fill="none" stroke="#a9e8e4" stroke-width="1.5" stroke-dasharray="4 10"/>
-                                <g class="wu-orbit">
-                                    <circle cx="390" cy="64" r="7" fill="#31c9c4"/>
-                                    <circle cx="595" cy="374" r="5" fill="#62b8ee"/>
-                                    <circle cx="188" cy="210" r="6" fill="#8bded8"/>
-                                </g>
-                                <!-- Ground plane -->
-                                <path d="M92 402 L376 246 L690 415 L398 574 Z" fill="#eaf8f7" stroke="#d3efed" stroke-width="2"/>
-                                <path d="M92 402 L398 574 L398 590 L92 418 Z" fill="#d7efed" opacity=".55"/>
-                                <!-- Treatment building -->
-                                <g filter="url(#wu-shadow)">
-                                    <path d="M166 300 L294 229 L420 298 L291 370 Z" fill="#f8ffff" stroke="#c7e9e7" stroke-width="2"/>
-                                    <path d="M166 300 L291 370 L291 449 L166 379 Z" fill="url(#wu-building)"/>
-                                    <path d="M291 370 L420 298 L420 377 L291 449 Z" fill="#b9e5e3"/>
-                                    <path d="M183 291 L294 229 L403 290 L292 353 Z" fill="#ffffff" stroke="#c7e9e7" stroke-width="2"/>
-                                    <path d="M215 294 L294 250 L370 292 L292 336 Z" fill="#dff6f4"/>
-                                    <path d="M232 299 L294 265 L353 298 L292 332 Z" fill="#a5e3df"/>
-                                    <path d="M254 310 L294 288 L331 309 L291 331 Z" fill="#55c9c4"/>
-                                    <path d="M191 343 L269 387 L269 423 L191 379 Z" fill="#ffffff" opacity=".85"/>
-                                    <path d="M305 389 L389 342 L389 376 L305 423 Z" fill="#f5ffff" opacity=".8"/>
-                                    <path d="M191 343 L269 387" stroke="#b3dfdc" stroke-width="2"/>
-                                    <path d="M305 389 L389 342" stroke="#b3dfdc" stroke-width="2"/>
-                                </g>
-                                <!-- Reservoir -->
-                                <g filter="url(#wu-shadow)">
-                                    <ellipse cx="516" cy="380" rx="77" ry="36" fill="#d5f3f1"/>
-                                    <path d="M439 333 Q516 290 593 333 L593 382 Q516 425 439 382 Z" fill="url(#wu-glass)" stroke="#a9dcda" stroke-width="2"/>
-                                    <ellipse cx="516" cy="333" rx="77" ry="36" fill="#f7ffff" stroke="#a9dcda" stroke-width="2"/>
-                                    <ellipse cx="516" cy="337" rx="61" ry="25" fill="url(#wu-water)" opacity=".86"/>
-                                    <path d="M454 341 Q516 369 578 341" fill="none" stroke="#ffffff" stroke-width="3" opacity=".8"/>
-                                    <path d="M452 355 Q516 383 580 355" fill="none" stroke="#ffffff" stroke-width="2" opacity=".42"/>
-                                </g>
-                                <!-- Elevated water tower -->
-                                <g filter="url(#wu-shadow)">
-                                    <path d="M552 178 L552 288 M595 178 L595 288" stroke="#83c8c8" stroke-width="8" stroke-linecap="round"/>
-                                    <path d="M541 179 L606 179 L606 221 Q574 239 541 221 Z" fill="#e8fbfa" stroke="#9bd9d7" stroke-width="2"/>
-                                    <ellipse cx="573.5" cy="179" rx="32.5" ry="13" fill="#ffffff" stroke="#9bd9d7" stroke-width="2"/>
-                                    <ellipse cx="573.5" cy="184" rx="23" ry="8" fill="url(#wu-water)" opacity=".85"/>
-                                    <path d="M547 246 L600 246 M547 265 L600 265" stroke="#a9dedd" stroke-width="3" stroke-linecap="round"/>
-                                </g>
-                                <!-- Pipe network -->
-                                <path d="M291 449 C291 487 352 489 398 464 S467 433 485 414" fill="none" stroke="#a7e8e3" stroke-width="23" stroke-linecap="round"/>
-                                <path d="M291 449 C291 487 352 489 398 464 S467 433 485 414" fill="none" stroke="url(#wu-water)" stroke-width="13" stroke-linecap="round" stroke-dasharray="18 15" class="wu-flow"/>
-                                <path d="M573 288 C640 300 658 354 628 391" fill="none" stroke="#a7e8e3" stroke-width="16" stroke-linecap="round"/>
-                                <path d="M573 288 C640 300 658 354 628 391" fill="none" stroke="#32bfc3" stroke-width="7" stroke-linecap="round" stroke-dasharray="10 13" class="wu-flow wu-flow-delay"/>
-                                <!-- Trees -->
-                                <g>
-                                    <path d="M130 391 L130 350" stroke="#8bbcb1" stroke-width="7" stroke-linecap="round"/>
-                                    <circle cx="130" cy="342" r="23" fill="#9adbd0"/><circle cx="116" cy="351" r="14" fill="#b5e9dd"/>
-                                    <path d="M662 438 L662 399" stroke="#8bbcb1" stroke-width="7" stroke-linecap="round"/>
-                                    <circle cx="662" cy="389" r="24" fill="#9adbd0"/><circle cx="646" cy="398" r="14" fill="#b5e9dd"/>
-                                </g>
-                                <!-- Floating drops -->
-                                <g class="wu-drop wu-drop-one"><path d="M100 190 C100 190 82 214 82 226 A18 18 0 0 0 118 226 C118 214 100 190 100 190Z" fill="#6bd8d1" opacity=".85"/></g>
-                                <g class="wu-drop wu-drop-two"><path d="M660 118 C660 118 648 134 648 143 A12 12 0 0 0 672 143 C672 134 660 118 660 118Z" fill="#69bce9" opacity=".8"/></g>
-                                <g class="wu-drop wu-drop-three"><circle cx="225" cy="155" r="7" fill="#45c9c4" opacity=".7"/></g>
-                                <!-- Quality badge -->
-                                <g filter="url(#wu-shadow)">
-                                    <rect x="83" y="457" width="146" height="62" rx="17" fill="#ffffff"/>
-                                    <circle cx="108" cy="488" r="12" fill="#e1f8f2"/>
-                                    <path d="M102 488 L107 493 L115 482" fill="none" stroke="#20b88f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <text x="129" y="484" font-size="10" font-weight="700" fill="#78949a" letter-spacing="1">KVALITĀTE</text>
-                                    <text x="129" y="500" font-size="12" font-weight="700" fill="#183d50">Pārbaudīta</text>
-                                </g>
-                            </svg>
-                            <div class="wu-art-caption"><span class="wu-caption-line"></span> No avota līdz mājām — katrs piliens ir svarīgs.</div>
-                        </div>
-                    </div>
-                    <div class="wu-hero-bottom container">
-                        <span>ŪDENSAPGĀDE</span><i></i><span>NOTEKŪDEŅI</span><i></i><span>ILGTSPĒJĪBA</span>
-                        <a href="#par-mums">Uzzināt vairāk <span>↓</span></a>
-                    </div>
-                </section>
-
-                <section class="wu-stats">
-                    <div class="container wu-stats-grid">
-                        <div class="wu-stat-intro"><span class="wu-section-kicker">MŪSU DARBS SKAITĻOS</span><h2>Ik dienu.<br/>Visiem.</h2></div>
-                        <div class="wu-stat"><strong data-wu-count="24">0</strong><span>/7</span><p>Rūpes par sistēmas darbību</p></div>
-                        <div class="wu-stat"><strong data-wu-count="100">0</strong><span>%</span><p>Atbildība par katru pilienu</p></div>
-                        <div class="wu-stat"><strong data-wu-count="365">0</strong><p>Dienas gadā — kopā ar jums</p></div>
-                    </div>
-                </section>
-
-                <section id="pakalpojumi" class="wu-services oe_structure">
+                <!-- Hero: what a resident needs first: is my water fine, and is anything happening at my address -->
+                <section class="wu-hero">
                     <div class="container">
-                        <div class="wu-section-heading">
-                            <div><span class="wu-section-kicker">KO MĒS DARĀM</span><h2>Viss nepieciešamais.<br/><em>Vienā sistēmā.</em></h2></div>
-                            <p>No kvalitatīva dzeramā ūdens līdz atbildīgai notekūdeņu apsaimniekošanai — nodrošinām pakalpojumus, kas uztur ikdienas dzīvi kustībā.</p>
+                        <div class="wu-hero-grid">
+                            <div class="wu-hero-copy">
+                                <p class="wu-overline">Demo Ūdenssaimniecība SIA</p>
+                                <h1>Ūdens jūsu krānā ir pārbaudīts arī šodien.</h1>
+                                <p class="wu-lead">Mēs apgādājam pilsētu ar dzeramo ūdeni un savācam notekūdeņus visu diennakti. Šeit varat uzzināt, vai jūsu adresē plānoti darbi, nodot skaitītāja rādījumu un ziņot par bojājumu.</p>
+                                <form class="wu-check" action="#darbi" role="search">
+                                    <label for="wu-address">Pārbaudiet savu adresi</label>
+                                    <div class="wu-check-row">
+                                        <input id="wu-address" type="text" autocomplete="street-address" placeholder="Piemēram, Brīvības iela"/>
+                                        <button type="submit" class="wu-btn">Rādīt darbus</button>
+                                    </div>
+                                </form>
+                            </div>
+
+                            <aside class="wu-board" aria-labelledby="wu-board-title">
+                                <div class="wu-board-head">
+                                    <h2 id="wu-board-title">Tīkla stāvoklis</h2>
+                                    <span class="wu-live"><span class="wu-live-dot" aria-hidden="true"></span><span data-wu-today="1">šodien</span></span>
+                                </div>
+                                <dl class="wu-board-list">
+                                    <div class="wu-board-row">
+                                        <dt>Dzeramā ūdens kvalitāte</dt>
+                                        <dd><span class="wu-tag wu-tag-ok">Atbilst normatīviem</span></dd>
+                                    </div>
+                                    <div class="wu-board-row">
+                                        <dt>Spiediens ūdensvadā</dt>
+                                        <dd><span class="wu-tag wu-tag-ok">Normāls</span></dd>
+                                    </div>
+                                    <div class="wu-board-row">
+                                        <dt>Avārijas</dt>
+                                        <dd><span class="wu-tag wu-tag-warn">1 novēršana</span><small>Imanta, ūdens atslēgts līdz 18.00</small></dd>
+                                    </div>
+                                    <div class="wu-board-row">
+                                        <dt>Plānotie darbi šonedēļ</dt>
+                                        <dd><a href="#darbi">6 adreses</a></dd>
+                                    </div>
+                                </dl>
+                                <p class="wu-board-foot">Avārijas dienests strādā visu diennakti: <a href="tel:+37160000000">+371 6000 0000</a></p>
+                            </aside>
                         </div>
-                        <div class="wu-service-grid">
-                            <a class="wu-service-card wu-card-water" href="/contactus">
-                                <div class="wu-card-icon">⌁</div><span class="wu-card-number">01 / ŪDENS</span>
-                                <h3>Dzeramais ūdens</h3><p>Tīrs, drošs un kvalitatīvs ūdens jūsu mājām un uzņēmumam.</p><span class="wu-card-arrow">↗</span>
-                                <div class="wu-card-wave"></div>
+                    </div>
+                </section>
+
+                <!-- Self-service: every link opens a real Odoo function -->
+                <section class="wu-actions" aria-label="Pakalpojumi tiešsaistē">
+                    <div class="container">
+                        <div class="wu-actions-grid">
+                            <a class="wu-action" href="/my">
+                                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M16 16 L22 10"/><path d="M10 21h12"/></svg>
+                                <h3>Nodot skaitītāja rādījumu</h3>
+                                <p>Klienta portālā, līdz katra mēneša 25. datumam</p>
                             </a>
-                            <a class="wu-service-card wu-card-waste" href="/contactus">
-                                <div class="wu-card-icon">≈</div><span class="wu-card-number">02 / VIDE</span>
-                                <h3>Notekūdeņi</h3><p>Atbildīga savākšana, attīrīšana un atgriešana dabas apritē.</p><span class="wu-card-arrow">↗</span>
-                                <div class="wu-card-wave"></div>
+                            <a class="wu-action" href="/helpdesk">
+                                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z"/><path d="M16 14v6"/><circle cx="16" cy="23.5" r=".6"/></svg>
+                                <h3>Ziņot par bojājumu</h3>
+                                <p>Noplūde, aizsprostojums vai ūdens nav pieejams</p>
                             </a>
-                            <a class="wu-service-card wu-card-network" href="/contactus">
-                                <div class="wu-card-icon">⌘</div><span class="wu-card-number">03 / INFRASTRUKTŪRA</span>
-                                <h3>Tīkli un uzturēšana</h3><p>Uzticama infrastruktūra, regulāra apkope un operatīva reakcija.</p><span class="wu-card-arrow">↗</span>
-                                <div class="wu-card-wave"></div>
+                            <a class="wu-action" href="/my/invoices">
+                                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h16v24l-4-2-4 2-4-2-4 2z"/><path d="M12 11h8M12 16h8M12 21h5"/></svg>
+                                <h3>Rēķini un maksājumi</h3>
+                                <p>Apskatiet rēķinus un apmaksas vēsturi</p>
                             </a>
-                            <a class="wu-service-card wu-card-lab" href="/contactus">
-                                <div class="wu-card-icon">✳</div><span class="wu-card-number">04 / KVALITĀTE</span>
-                                <h3>Ūdens kontrole</h3><p>Regulāras pārbaudes un rūpes par ūdens kvalitāti ikvienā posmā.</p><span class="wu-card-arrow">↗</span>
-                                <div class="wu-card-wave"></div>
+                            <a class="wu-action" href="/appointment">
+                                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2"/><path d="M5 13h22M11 4v6M21 4v6"/></svg>
+                                <h3>Pieteikt konsultāciju</h3>
+                                <p>Par jaunu pieslēgumu vai līguma maiņu</p>
                             </a>
                         </div>
                     </div>
                 </section>
 
-                <section id="par-mums" class="wu-network-section oe_structure">
-                    <div class="container wu-network-layout">
-                        <div class="wu-network-visual">
-                            <div class="wu-network-orbit orbit-a"></div><div class="wu-network-orbit orbit-b"></div>
-                            <div class="wu-network-core"><span>H₂O</span><small>ŪDENS APRITE</small></div>
-                            <div class="wu-network-node node-a"><b>01</b><span>Avots</span></div>
-                            <div class="wu-network-node node-b"><b>02</b><span>Attīrīšana</span></div>
-                            <div class="wu-network-node node-c"><b>03</b><span>Piegāde</span></div>
-                            <div class="wu-network-node node-d"><b>04</b><span>Atgriešana</span></div>
-                            <svg class="wu-network-lines" viewBox="0 0 500 430" aria-hidden="true"><path d="M250 215 L250 48 M250 215 L435 215 M250 215 L250 382 M250 215 L65 215" /><circle cx="250" cy="48" r="4"/><circle cx="435" cy="215" r="4"/><circle cx="250" cy="382" r="4"/><circle cx="65" cy="215" r="4"/></svg>
+                <!-- Planned works with address filter -->
+                <section id="darbi" class="wu-section">
+                    <div class="container">
+                        <div class="wu-section-head">
+                            <h2>Plānotie darbi un ūdens atslēgumi</h2>
+                            <p>Par plānotiem atslēgumiem iedzīvotājus brīdinām vismaz divas darba dienas iepriekš — ar paziņojumu kāpņu telpā, īsziņu un šajā sarakstā.</p>
                         </div>
-                        <div class="wu-network-copy">
-                            <span class="wu-section-kicker">VIENA VIDE. KOPĪGA ATBILDĪBA.</span>
-                            <h2>Ūdens aprite<br/>ir <em>dzīves aprite.</em></h2>
-                            <p>Mēs skatāmies uz ūdenssaimniecību kā vienotu sistēmu. Katrs tās posms — no ieguves un attīrīšanas līdz piegādei un atgriešanai dabā — ir svarīgs.</p>
-                            <a href="/about-us" class="wu-inline-link">Vairāk par mums <span>↗</span></a>
+                        <div class="wu-table-wrap">
+                            <table class="wu-table wu-works">
+                                <thead>
+                                    <tr><th scope="col">Datums</th><th scope="col">Adrese</th><th scope="col">Darbi</th><th scope="col">Ūdens nebūs</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr data-street="Brīvības iela"><td>15. decembris</td><td>Brīvības iela 101–121</td><td>Ūdensvada aizbīdņa nomaiņa</td><td>9.00–14.00</td></tr>
+                                    <tr data-street="Lāčplēša iela"><td>15. decembris</td><td>Lāčplēša iela 60–74</td><td>Ievada remonts</td><td>10.00–13.00</td></tr>
+                                    <tr data-street="Kurzemes prospekts"><td>16. decembris</td><td>Kurzemes prospekts 3–15</td><td>Maģistrālā vada savienojuma remonts</td><td>8.00–16.00</td></tr>
+                                    <tr data-street="Lielvārdes iela"><td>17. decembris</td><td>Lielvārdes iela 120–136</td><td>Hidranta nomaiņa</td><td>11.00–14.00</td></tr>
+                                    <tr data-street="Ganību dambis"><td>17. decembris</td><td>Ganību dambis 24</td><td>Kanalizācijas akas remonts</td><td>Netiek atslēgts</td></tr>
+                                    <tr data-street="Dzirciema iela"><td>18. decembris</td><td>Dzirciema iela 50–66</td><td>Ūdensvada skalošana</td><td>9.00–12.00</td></tr>
+                                </tbody>
+                            </table>
+                            <p class="wu-works-empty" hidden="hidden">Šajā adresē tuvākajās dienās darbi nav plānoti.</p>
                         </div>
                     </div>
                 </section>
 
-                <section class="wu-quality-strip">
-                    <div class="container wu-quality-inner">
-                        <div><span class="wu-section-kicker">MŪSU PRIORITĀTE</span><h2>Kvalitāte, ko<br/><em>varat uzticēt.</em></h2></div>
-                        <div class="wu-quality-copy"><p>Ūdens kvalitāte un pakalpojumu nepārtrauktība sākas ar atbildīgu ikdienas darbu. Mēs rūpējamies par katru infrastruktūras posmu.</p><a href="/contactus" class="wu-btn-light">Uzdot jautājumu <span>↗</span></a></div>
-                        <div class="wu-quality-decoration"><span>H₂O</span><i></i><i></i><i></i></div>
+                <!-- Water quality -->
+                <section id="kvalitate" class="wu-section wu-quality">
+                    <div class="container">
+                        <div class="wu-quality-grid">
+                            <div class="wu-section-head wu-section-head-stack">
+                                <h2>Ūdens kvalitāte</h2>
+                                <p>Ūdeni pārbaudām akreditētā laboratorijā gan attīrīšanas stacijā, gan pie patērētājiem. Tabulā redzams pēdējā parauga rezultāts salīdzinājumā ar dzeramā ūdens normatīviem.</p>
+                                <p class="wu-note">Paraugs ņemts <span data-wu-today="1">šodien</span>, ūdens attīrīšanas stacijas izejā.</p>
+                            </div>
+                            <div class="wu-table-wrap">
+                                <table class="wu-table wu-params">
+                                    <thead>
+                                        <tr><th scope="col">Rādītājs</th><th scope="col">Rezultāts</th><th scope="col">Normatīvs</th><th scope="col"><span class="visually-hidden">Vērtējums</span></th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>pH</td><td>7,6</td><td>6,5–9,5</td><td><span class="wu-tag wu-tag-ok">Atbilst</span></td></tr>
+                                        <tr><td>Dzelzs</td><td>0,06 mg/l</td><td>≤ 0,2 mg/l</td><td><span class="wu-tag wu-tag-ok">Atbilst</span></td></tr>
+                                        <tr><td>Mangāns</td><td>0,01 mg/l</td><td>≤ 0,05 mg/l</td><td><span class="wu-tag wu-tag-ok">Atbilst</span></td></tr>
+                                        <tr><td>Duļķainība</td><td>0,3 NTU</td><td>≤ 1 NTU</td><td><span class="wu-tag wu-tag-ok">Atbilst</span></td></tr>
+                                        <tr><td>Nitrāti</td><td>2,1 mg/l</td><td>≤ 50 mg/l</td><td><span class="wu-tag wu-tag-ok">Atbilst</span></td></tr>
+                                        <tr><td>E. coli</td><td>0 KVV/100 ml</td><td>0 KVV/100 ml</td><td><span class="wu-tag wu-tag-ok">Atbilst</span></td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
                     </div>
                 </section>
 
-                <section class="wu-contact oe_structure">
-                    <div class="container wu-contact-box">
-                        <div><span class="wu-section-kicker">ESAM TE, LAI PALĪDZĒTU</span><h2>Vai jums ir<br/>jautājums?</h2><p>Sazinieties ar mums — palīdzēsim atrast atbildi.</p></div>
-                        <a href="/contactus" class="wu-btn-primary">Sazināties <span>↗</span></a>
-                        <div class="wu-contact-watermark">H₂O</div>
+                <!-- Scale -->
+                <section class="wu-scale">
+                    <div class="container">
+                        <div class="wu-scale-grid">
+                            <h2>Infrastruktūra, kas strādā nepārtraukti</h2>
+                            <dl class="wu-figures">
+                                <div><dt>ūdensvada tīkls</dt><dd>1 240 km</dd></div>
+                                <div><dt>kanalizācijas tīkls</dt><dd>1 050 km</dd></div>
+                                <div><dt>notekūdeņu attīrīšana diennaktī</dt><dd>140 000 m³</dd></div>
+                                <div><dt>klientu līgumi</dt><dd>38 500</dd></div>
+                            </dl>
+                        </div>
                     </div>
                 </section>
 
+                <!-- Contacts -->
+                <section class="wu-section wu-contact">
+                    <div class="container">
+                        <div class="wu-contact-grid">
+                            <div>
+                                <h2>Sazinieties ar mums</h2>
+                                <p>Klientu centrā palīdzam ar līgumiem, rēķiniem un pieslēgumiem. Avārijas gadījumā zvaniet uzreiz — dienests strādā visu diennakti.</p>
+                            </div>
+                            <div class="wu-contact-cell wu-contact-urgent">
+                                <h3>Avārijas dienests</h3>
+                                <a href="tel:+37160000000">+371 6000 0000</a>
+                                <p>Visu diennakti</p>
+                            </div>
+                            <div class="wu-contact-cell">
+                                <h3>Klientu centrs</h3>
+                                <a href="tel:+37160000001">+371 6000 0001</a>
+                                <p>Darba dienās 8.00–17.00</p>
+                                <a class="wu-link" href="/contactus">Rakstīt mums</a>
+                            </div>
+                        </div>
+                        <p class="wu-demo-note">Demonstrācijas vietne. Uzņēmums, adreses, tālruņi un mērījumi ir izdomāti.</p>
+                    </div>
+                </section>
             </div>
         </xpath>
     </template>
