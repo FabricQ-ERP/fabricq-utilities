@@ -1,12 +1,12 @@
 {
     "name": "FabricQ Backend Theme",
-    "summary": "FabricQ look for the Odoo backend: navy navigation bar, IBM Plex Sans, calmer colours",
-    "version": "20.0.1.0.1",
+    "summary": "FabricQ look for the Odoo backend: FabricQ blue accents and IBM Plex Sans on the standard Odoo layout",
+    "version": "20.0.1.0.2",
     "category": "Themes/Backend",
     "author": "FabricQ",
     "website": "https://fabricq.org",
     "license": "LGPL-3",
-    "depends": ["web", "mail"],
+    "depends": ["web", "mail", "mysubscription"],
     "data": [
         "views/webclient_templates.xml",
         "data/menus.xml",
@@ -16,6 +16,7 @@
             ("prepend", "fabricq_backend_theme/static/src/scss/primary_variables.scss"),
         ],
         "web.assets_backend": [
+            "fabricq_backend_theme/static/src/js/mysubscription_patch.js",
             "fabricq_backend_theme/static/src/scss/fonts.scss",
             "fabricq_backend_theme/static/src/scss/backend.scss",
         ],
