@@ -21,9 +21,4 @@
         <field name="implied_ids" eval="[(4, ref('group_fabricq_utility_user'))]"/>
         <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
     </record>
-    <record id="rule_service_point_company" model="ir.rule">
-        <field name="name">Service point: multi-company</field>
-        <field name="model_id" ref="model_fabricq_service_point"/>
-        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
-    </record>
 </odoo>

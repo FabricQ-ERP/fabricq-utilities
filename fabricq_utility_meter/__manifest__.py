@@ -8,7 +8,7 @@
     "license": "LGPL-3",
     "depends": ["fabricq_utility_base"],
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "views/fabricq_meter_reading_views.xml",
         "views/fabricq_meter_views.xml",
         "views/fabricq_service_point_views.xml",

@@ -9,7 +9,7 @@
     "depends": ["base", "mail", "uom"],
     "data": [
         "security/fabricq_utility_security.xml",
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "data/fabricq_utility_service_data.xml",
         "views/fabricq_utility_service_views.xml",
         "views/fabricq_service_point_views.xml",
