@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_workspace" model="ir.actions.client">
+        <field name="name">Mana darba vieta</field>
+        <field name="tag">fabricq_workspace</field>
+    </record>
+    <menuitem id="menu_workspace_root" name="Mana darba vieta" action="action_workspace" sequence="1"
+              web_icon="fabricq_workspace,static/src/img/house.svg" groups="base.group_user"/>
+</odoo>

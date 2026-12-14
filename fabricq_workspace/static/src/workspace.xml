@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="fabricq_workspace.Workspace">
+        <div class="o_action o_fq_workspace">
+            <div class="o_fq_ws_inner" t-if="state.data">
+                <header class="o_fq_ws_head">
+                    <div>
+                        <h1>Mana darba vieta</h1>
+                        <p><t t-esc="state.data.user"/>, <t t-esc="state.data.date"/></p>
+                    </div>
+                    <div class="o_fq_ws_quick" t-if="state.data.quick.length">
+                        <button t-foreach="state.data.quick" t-as="item" t-key="item.label"
+                                class="btn" t-att-class="item_first ? 'btn-primary' : 'btn-secondary'"
+                                t-on-click="() => this.openQuick(item)">
+                            <t t-esc="item.label"/>
+                        </button>
+                    </div>
+                </header>
+                <section class="o_fq_ws_section" t-foreach="state.data.sections" t-as="sec" t-key="sec.title">
+                    <h2 t-esc="sec.title"/>
+                    <div class="o_fq_ws_tiles">
+                        <button t-foreach="sec.tiles" t-as="tile" t-key="tile.label"
+                                class="o_fq_ws_tile"
+                                t-att-class="{'o_fq_attn': tile.attention and tile.count, 'o_fq_zero': !tile.count}"
+                                t-on-click="() => this.openTile(tile)">
+                            <span class="o_fq_ws_count" t-esc="tile.count"/>
+                            <span class="o_fq_ws_label" t-esc="tile.label"/>
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </t>
+</templates>
