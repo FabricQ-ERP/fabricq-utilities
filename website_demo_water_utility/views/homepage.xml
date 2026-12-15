@@ -38,7 +38,7 @@
                         <div class="wu-status-grid">
                             <div class="wu-status-title">
                                 <h2 id="wu-board-title">Tīkla stāvoklis</h2>
-                                <span class="wu-live"><span class="wu-live-dot" aria-hidden="true"></span><span t-out="(lambda d: '%s. gada %s. %s' % (d.year, d.day, ['janvāris','februāris','marts','aprīlis','maijs','jūnijs','jūlijs','augusts','septembris','oktobris','novembris','decembris'][d.month - 1]))(datetime.date.today())"/></span>
+                                <span class="wu-live"><span class="wu-live-dot" aria-hidden="true"></span><span class="o_not_editable" data-wu-today="1">šodien</span></span>
                             </div>
                             <div class="wu-status-cell">
                                 <p>Dzeramā ūdens kvalitāte</p>
@@ -123,7 +123,7 @@
                             <div class="wu-section-head wu-section-head-stack">
                                 <h2>Ūdens kvalitāte</h2>
                                 <p>Ūdeni pārbaudām akreditētā laboratorijā gan attīrīšanas stacijā, gan pie patērētājiem. Tabulā redzams pēdējā parauga rezultāts salīdzinājumā ar dzeramā ūdens normatīviem.</p>
-                                <p class="wu-note">Paraugs ņemts <span t-out="(lambda d: '%s. gada %s. %s' % (d.year, d.day, ['janvāris','februāris','marts','aprīlis','maijs','jūnijs','jūlijs','augusts','septembris','oktobris','novembris','decembris'][d.month - 1]))(datetime.date.today())"/>, ūdens attīrīšanas stacijas izejā.</p>
+                                <p class="wu-note">Paraugs ņemts <span class="o_not_editable" data-wu-today="1">šodien</span>, ūdens attīrīšanas stacijas izejā.</p>
                             </div>
                             <div class="wu-table-wrap">
                                 <table class="wu-table wu-params">
